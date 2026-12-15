@@ -92,6 +92,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/radhikagupta-31/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/radhikagupta-31/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/radhikagupta-31/Leetcode/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/radhikagupta-31/Leetcode/tree/master/0053-maximum-subarray) |
@@ -182,6 +183,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/radhikagupta-31/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/radhikagupta-31/Leetcode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/radhikagupta-31/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -252,4 +254,8 @@ This repository shows the number of leetcode problems solved by me using optimiz
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/radhikagupta-31/Leetcode/tree/master/1051-height-checker) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
