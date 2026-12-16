@@ -56,6 +56,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/radhikagupta-31/Leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0144-binary-tree-preorder-traversal](https://github.com/radhikagupta-31/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0844-backspace-string-compare](https://github.com/radhikagupta-31/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/radhikagupta-31/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -95,6 +96,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0011-container-with-most-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/radhikagupta-31/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/radhikagupta-31/Leetcode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/radhikagupta-31/Leetcode/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/radhikagupta-31/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/radhikagupta-31/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -188,6 +190,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0011-container-with-most-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/radhikagupta-31/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/radhikagupta-31/Leetcode/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0088-merge-sorted-array](https://github.com/radhikagupta-31/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/radhikagupta-31/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/radhikagupta-31/Leetcode/tree/master/0344-reverse-string) |
@@ -203,6 +206,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/radhikagupta-31/Leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/radhikagupta-31/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/radhikagupta-31/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -260,4 +264,8 @@ This repository shows the number of leetcode problems solved by me using optimiz
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0011-container-with-most-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
