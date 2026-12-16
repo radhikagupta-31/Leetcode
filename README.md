@@ -103,6 +103,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0217-contains-duplicate](https://github.com/radhikagupta-31/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/radhikagupta-31/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/radhikagupta-31/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/radhikagupta-31/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0905-sort-array-by-parity](https://github.com/radhikagupta-31/Leetcode/tree/master/0905-sort-array-by-parity) |
@@ -175,6 +176,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0242-valid-anagram](https://github.com/radhikagupta-31/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/radhikagupta-31/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0414-third-maximum-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/radhikagupta-31/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/radhikagupta-31/Leetcode/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/radhikagupta-31/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
