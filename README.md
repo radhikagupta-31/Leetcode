@@ -107,6 +107,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0350-intersection-of-two-arrays-ii](https://github.com/radhikagupta-31/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/radhikagupta-31/Leetcode/tree/master/0485-max-consecutive-ones) |
+| [0561-array-partition](https://github.com/radhikagupta-31/Leetcode/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/radhikagupta-31/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/radhikagupta-31/Leetcode/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/radhikagupta-31/Leetcode/tree/master/0905-sort-array-by-parity) |
@@ -180,6 +181,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0268-missing-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/radhikagupta-31/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0414-third-maximum-number) |
+| [0561-array-partition](https://github.com/radhikagupta-31/Leetcode/tree/master/0561-array-partition) |
 | [0905-sort-array-by-parity](https://github.com/radhikagupta-31/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/radhikagupta-31/Leetcode/tree/master/1051-height-checker) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/radhikagupta-31/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -257,6 +259,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/radhikagupta-31/Leetcode/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/radhikagupta-31/Leetcode/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
@@ -266,6 +269,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0011-container-with-most-water) |
+| [0561-array-partition](https://github.com/radhikagupta-31/Leetcode/tree/master/0561-array-partition) |
 ## Monotonic Stack
 |  |
 | ------- |
