@@ -108,6 +108,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0414-third-maximum-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/radhikagupta-31/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/radhikagupta-31/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0724-find-pivot-index](https://github.com/radhikagupta-31/Leetcode/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/radhikagupta-31/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/radhikagupta-31/Leetcode/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/radhikagupta-31/Leetcode/tree/master/1089-duplicate-zeros) |
@@ -215,6 +216,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/radhikagupta-31/Leetcode/tree/master/0724-find-pivot-index) |
 | [1208-get-equal-substrings-within-budget](https://github.com/radhikagupta-31/Leetcode/tree/master/1208-get-equal-substrings-within-budget) |
 ## Divide and Conquer
 |  |
