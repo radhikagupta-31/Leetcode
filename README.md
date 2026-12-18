@@ -122,6 +122,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [1920-build-array-from-permutation](https://github.com/radhikagupta-31/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/radhikagupta-31/Leetcode/tree/master/1929-concatenation-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/radhikagupta-31/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/radhikagupta-31/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/radhikagupta-31/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/radhikagupta-31/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3978-unique-middle-element](https://github.com/radhikagupta-31/Leetcode/tree/master/3978-unique-middle-element) |
@@ -189,6 +190,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/radhikagupta-31/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/radhikagupta-31/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/radhikagupta-31/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/radhikagupta-31/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Two Pointers
 |  |
 | ------- |
@@ -208,6 +210,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0917-reverse-only-letters](https://github.com/radhikagupta-31/Leetcode/tree/master/0917-reverse-only-letters) |
 | [1089-duplicate-zeros](https://github.com/radhikagupta-31/Leetcode/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/radhikagupta-31/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/radhikagupta-31/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3884-first-matching-character-from-both-ends](https://github.com/radhikagupta-31/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -274,6 +277,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0011-container-with-most-water](https://github.com/radhikagupta-31/Leetcode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/radhikagupta-31/Leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/radhikagupta-31/Leetcode/tree/master/0561-array-partition) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/radhikagupta-31/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Monotonic Stack
 |  |
 | ------- |
