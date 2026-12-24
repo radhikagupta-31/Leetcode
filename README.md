@@ -16,6 +16,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0387-first-unique-character-in-a-string](https://github.com/radhikagupta-31/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/radhikagupta-31/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/radhikagupta-31/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/radhikagupta-31/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -44,6 +45,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [2390-removing-stars-from-a-string](https://github.com/radhikagupta-31/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/radhikagupta-31/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/radhikagupta-31/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/radhikagupta-31/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/radhikagupta-31/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -194,6 +196,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/radhikagupta-31/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/radhikagupta-31/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/radhikagupta-31/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/radhikagupta-31/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -246,6 +249,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | ------- |
 | [0383-ransom-note](https://github.com/radhikagupta-31/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/radhikagupta-31/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/radhikagupta-31/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3978-unique-middle-element](https://github.com/radhikagupta-31/Leetcode/tree/master/3978-unique-middle-element) |
 ## Binary Indexed Tree
 |  |
@@ -283,6 +287,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0455-assign-cookies](https://github.com/radhikagupta-31/Leetcode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/radhikagupta-31/Leetcode/tree/master/0561-array-partition) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/radhikagupta-31/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/radhikagupta-31/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
