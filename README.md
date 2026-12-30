@@ -169,6 +169,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0070-climbing-stairs](https://github.com/radhikagupta-31/Leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/radhikagupta-31/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0268-missing-number](https://github.com/radhikagupta-31/Leetcode/tree/master/0268-missing-number) |
+| [2235-add-two-integers](https://github.com/radhikagupta-31/Leetcode/tree/master/2235-add-two-integers) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/radhikagupta-31/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/radhikagupta-31/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3894-traffic-signal-color](https://github.com/radhikagupta-31/Leetcode/tree/master/3894-traffic-signal-color) |
