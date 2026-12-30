@@ -15,6 +15,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [0383-ransom-note](https://github.com/radhikagupta-31/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/radhikagupta-31/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/radhikagupta-31/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/radhikagupta-31/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/radhikagupta-31/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/radhikagupta-31/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/radhikagupta-31/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -41,6 +42,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/radhikagupta-31/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/radhikagupta-31/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/radhikagupta-31/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/radhikagupta-31/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/radhikagupta-31/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/radhikagupta-31/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/radhikagupta-31/Leetcode/tree/master/2390-removing-stars-from-a-string) |
@@ -130,6 +132,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | [1929-concatenation-of-array](https://github.com/radhikagupta-31/Leetcode/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/radhikagupta-31/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/radhikagupta-31/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/radhikagupta-31/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/radhikagupta-31/Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/radhikagupta-31/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/radhikagupta-31/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -258,6 +261,7 @@ This repository shows the number of leetcode problems solved by me using optimiz
 | ------- |
 | [0383-ransom-note](https://github.com/radhikagupta-31/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/radhikagupta-31/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/radhikagupta-31/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/radhikagupta-31/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3978-unique-middle-element](https://github.com/radhikagupta-31/Leetcode/tree/master/3978-unique-middle-element) |
 ## Binary Indexed Tree
